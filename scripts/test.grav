@@ -1,0 +1,74 @@
+; ==== TEXT & VARIABLES ====
+say Hello Gravity!
+let name = Kelsi
+say My name is name
+input "Enter your favorite number:" -> favNum
+say Your favorite number is favNum
+printvars
+
+; ==== MATH / RANDOM ====
+dice 6
+roll 10
+add 5 7
+sub 10 3
+mul 2 4
+div 10 2
+pow 2 8
+mod 10 3
+sqrt 16
+rand 1 100
+
+; ==== FILE & DIRECTORY ====
+mkfl testfile.txt
+mkit MyFolder
+go MyFolder
+ls
+write testfile.txt "Hello from Gravity!"
+read testfile.txt
+go ..
+rmfl testfile.txt
+rmdir MyFolder
+
+; ==== CONTROL FLOW ====
+if 1 == 1
+say This will print
+else
+say This will not print
+while 0
+say Won't run
+for 3
+say Loop iteration
+break
+continue
+
+; ==== TIME ====
+sleep 500
+time
+timer
+
+; ==== GRAPHICS / GAME ====
+mkwin MyWindow 800 600
+drawrect 10 10 100 50
+drawcircle 200 200 75
+drawline 0 0 400 400
+setcolor red
+clearwin
+fillrect 50 50 100 100
+fillcircle 300 300 50
+move player 10 0
+spawn enemy 100 100
+shoot bullet
+collide player enemy
+
+; ==== MISC / META ====
+list
+credit
+version
+help
+dicehist
+pause
+play song.mp3
+stop
+clear
+cls
+exit
